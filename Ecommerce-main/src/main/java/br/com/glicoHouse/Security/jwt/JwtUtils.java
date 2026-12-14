@@ -19,7 +19,7 @@ public class JwtUtils {
 
 	public static final String JWT_BEARER = "Bearer ";
 	public static final String JWT_AUTHORIZATION = "Authorization";
-	public static final String SECRET_KEY = "vY3$1fC6eL8!zK9wP2rQ5mN7tA0sJdXhTgVbCeYxWzLuMkRtPoIqHeYuNbVxAzLk";
+	public static final String SECRET_KEY = java.util.Objects.requireNonNull(System.getenv("JWT_SECRET"), "JWT_SECRET environment variable is required");
 	public static final long EXPIRE_DAYS = 0;
 	public static final long EXPIRE_HOURS = 0;
 	public static final long EXPIRE_MINUTES = 30;
